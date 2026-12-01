@@ -24,6 +24,67 @@
 @media(max-width:800px){.wrap{width:min(100% - 36px,600px)}.header{height:70px}.nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:25px 24px 30px;flex-direction:column;align-items:stretch;gap:22px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav-cta{display:none}.menu-toggle{display:block}.hero{grid-template-columns:1fr}.hero-copy{padding:76px 26px 65px}.hero-image{min-height:440px}.hero h1{font-size:66px}.section{padding:78px 0}.section-head{display:block;margin-bottom:34px}.section-head p{margin-top:18px}.menu-grid{grid-template-columns:1fr;column-gap:0}.story-grid,.booking-grid,.visit-grid{grid-template-columns:1fr;gap:45px}.story-photo{height:420px;margin-right:15px}.gallery{height:230px;gap:8px}.booking-grid{gap:38px}.booking-form{gap:18px}.map-card{height:300px}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
 @media(max-width:440px){.hero h1{font-size:56px}.hero-image{min-height:350px}.hero-actions{gap:15px;flex-wrap:wrap}.booking-form{grid-template-columns:1fr}.field.full,.booking-form .btn,.form-note,.form-status{grid-column:auto}.gallery{height:175px}.brand{font-size:21px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* BLOOM — white gallery / impressionist buttons */
+:root{--ink:#252a32;--coffee:#39424d;--cream:#f8fafc;--paper:#fff;--muted:#78818d;--accent:#7898c5;--line:rgba(48,65,88,.13)}
+body{background:#fff;color:var(--ink)}
+.topline{background:#eef3fa;color:#637b9c}
+.header{background:rgba(255,255,255,.92)}
+.nav{color:#596575}
+.hero{background:#fff}
+.hero-copy p,.story-copy p,.section-head p,.visit-info p{color:#78818d}
+.hero h1 em{color:#829bc4}
+.hero-image:after{background:linear-gradient(90deg,rgba(255,255,255,.08),transparent 40%)}
+.hero-stamp{border-color:rgba(255,255,255,.8);text-shadow:0 2px 14px #26334b88}
+.marquee{background:#edf2f8;color:#667fa5}
+.menu-section,.visit,.story{background:#fff}
+.story-note{border-color:#9bb2d2}
+.story-photo:after{border-color:#9bb2d2}
+.booking{background:#f2f5fa;color:#283344}
+.booking .eyebrow{color:#718db7}
+.booking-copy p,.booking-meta{color:#748196}
+.field label{color:#718096}
+.field input,.field select,.field textarea{color:#283344;border-color:#cbd5e2}
+.field input::placeholder{color:#a0a9b6}
+.field select option{color:#283344}
+.booking-form .btn{background:#fff;color:#35445d;border-color:#d6dfeb}
+.form-note{color:#8792a2}
+.form-status{color:#6684b1}
+.map-card{background:#edf1f5}
+.map-pin{background:#fff;box-shadow:0 12px 32px #34445a18}
+.footer{background:#f4f6f9;color:#354052;border-top:1px solid #e8edf3}
+.footer p,.footer-links{color:#8490a0}
+.btn,.nav-cta,.filter{
+ position:relative;isolation:isolate;overflow:hidden;
+ border:1px solid rgba(112,139,180,.32);
+ color:#34435b;
+ background:
+ radial-gradient(ellipse at 18% 22%,rgba(255,255,255,.98) 0 12%,transparent 42%),
+ radial-gradient(ellipse at 82% 76%,rgba(218,229,247,.95) 0 10%,transparent 48%),
+ linear-gradient(118deg,#e8effa 0%,#f8e9e9 48%,#e7f0e5 100%);
+ border-radius:48% 52% 44% 56% / 56% 43% 57% 44%;
+ box-shadow:inset 0 1px 0 #ffffffd9,0 5px 14px rgba(89,112,150,.13);
+ text-shadow:0 1px 0 #fff;
+ transition:transform .28s ease,box-shadow .28s ease,filter .28s ease;
+}
+.btn:before,.nav-cta:before,.filter:before{
+ content:"";position:absolute;inset:3px;border-radius:inherit;z-index:-1;
+ background:linear-gradient(135deg,rgba(255,255,255,.45),transparent 55%);
+ opacity:.9;pointer-events:none
+}
+.btn:hover,.nav-cta:hover,.filter:hover,.filter.active{
+ color:#2f4059;border-color:#a9bad4;
+ background:
+ radial-gradient(ellipse at 22% 25%,#fff 0 12%,transparent 44%),
+ linear-gradient(115deg,#dce8f8,#f5e1e4 52%,#e1eddf);
+ transform:translateY(-3px) rotate(-1deg);
+ box-shadow:inset 0 1px 0 #fff,0 9px 22px rgba(89,112,150,.2);
+ filter:saturate(1.08)
+}
+.text-link{border-color:#9aafd0;color:#526b91}
+@media(max-width:800px){.nav{background:#fff}}
+@media(prefers-reduced-motion:reduce){.btn,.nav-cta,.filter{transition:none}}
+
 </style>
 </head>
 <body>
